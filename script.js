@@ -49,7 +49,7 @@ const RS=['kebaikanmu','hatimu yang indah','selera humormu','perhatianmu','kegig
 const rl=$('#rs');rl.style.setProperty('--n',A);let rd=0;
 for(let i=0;i<A;i++){const li=document.createElement('li'),last=i==A-1;li.innerHTML=`<b>${String(i+1).padStart(2,'0')}.</b>${last?'cukup dengan menjadi dirimu ♡':RS[i%RS.length]}`;li.onclick=e=>{if(li.classList.contains('on'))return;li.classList.add('on');rd++;$('#rc').textContent=`(${rd}/${A})`;pop(e.clientX,e.clientY,'♥');vib(10);if(rd==A){mid();toast(`Semua ${A} alasan sudah kamu rasakan. Dan masih banyak lagi 💗`)}};rl.appendChild(li)}
 // slide 7 things
-const TH=[['images/child.jpg','Senyum kecil di bawah topi jerami itu masih sama.'],['images/now.jpg','Tatapan tenang yang bikin dunia ikut diam.'],['images/portrait.jpg','Cahaya merah hangat ini, hangat dan berani seperti kamu.'],['images/foto4.jpg','Momen kecil yang selalu enak diingat.'],['images/foto5.jpg','Di foto ini kamu kelihatan kamu banget.'],['images/foto6.jpg','Satu lagi alasan buat tersenyum hari ini.']];
+const TH=[['images/foto4.jpg','Momen kecil yang selalu enak diingat.'],['images/now.jpg','Tatapan tenang yang bikin dunia ikut diam.'],['images/portrait.jpg','Cahaya hangat ini, hangat dan berani seperti kamu.'],['images/foto5.jpg','Di foto ini kamu kelihatan kamu banget.'],['images/foto6.jpg','Satu lagi alasan buat tersenyum hari ini.'],['images/foto7.jpg','Selalu ada alasan untuk bangga padamu.']];
 $('#pg').innerHTML=TH.map((t,i)=>`<div class="pf" data-k="${i}">${t[0].length>3?`<img src="${t[0]}" alt="">`:t[0]}</div>`).join('');
 $$('.pf').forEach(f=>f.onclick=e=>{toast(TH[f.dataset.k][1]);burst(e.clientX,e.clientY,30);vib(15)});
 // slide 8 wishes
